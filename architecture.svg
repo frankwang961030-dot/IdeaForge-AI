@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="920" viewBox="0 0 1480 920" role="img" aria-labelledby="title desc">
+  <title id="title">IdeaForge AI — how a proposal keeps its sources</title>
+  <desc id="desc">A browser sends same-origin requests to a local FastAPI service. The service calls deterministic extraction and scoring and stores snapshots in SQLite. An optional local Ollama model can suggest actions. Only a consented public project can use DeepSeek Flash across the network. The service validates the response and rechecks the sources before saving. A person can review and challenge a score.</desc>
+  <defs>
+    <style>
+      text {font-family:'Segoe UI',Arial,sans-serif;fill:#182e2b}
+      .eyebrow {font-size:17px;font-weight:700;letter-spacing:2.5px;fill:#006951}
+      .title {font-size:44px;font-weight:700}
+      .h {font-size:29px;font-weight:700}
+      .body {font-size:21px;fill:#425e58}
+      .label {font-size:17px;font-weight:700;letter-spacing:1.3px;fill:#006951}
+      .fine {font-size:18px;font-weight:600;fill:#425e58}
+      .white {fill:#ffffff}
+      .mint {fill:#aff4d6}
+      .amber {fill:#805617}
+      .card {fill:#ffffff;stroke:#c7dcd2;stroke-width:2}
+      .link {fill:none;stroke:#006951;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+      .icon {fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#006951" d="M1 1 9 5 1 9Z"/></marker>
+    <marker id="gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path fill="#98671d" d="M1 1 9 5 1 9Z"/></marker>
+  </defs>
+  <rect width="1480" height="920" fill="#f6f7f3"/>
+  <g transform="translate(66 45)" color="#006951">
+    <path class="icon" d="M4 1v21h24M4 11h13l8-8"/>
+    <circle cx="4" cy="1" r="4" fill="#006951"/><circle cx="28" cy="22" r="4" fill="#006951"/><circle cx="25" cy="3" r="4" fill="#006951"/>
+  </g>
+  <text class="eyebrow" x="116" y="64">IDEAFORGE AI   /   SYSTEM ARCHITECTURE</text>
+  <text class="title" x="64" y="126">How a proposal keeps its sources</text>
+  <g class="link" marker-end="url(#arrow)"><path d="M945 110h46"/></g>
+  <text class="fine" x="1005" y="116">Local flow</text>
+  <path d="M1150 110h46" stroke="#98671d" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#gold)"/>
+  <text class="fine" x="1212" y="116">Optional cloud call</text>
+
+  <path fill="#e3efe8" d="M62 168H1418Q1448 168 1448 198V446Q1448 476 1418 476H1000Q967 476 967 509V756Q967 786 937 786H62Q32 786 32 756V198Q32 168 62 168Z"/>
+  <text class="label" x="64" y="207">LOCAL WORKSTATION</text>
+  <text class="fine" x="1128" y="207">No API key needed offline</text>
+
+  <rect class="card" x="64" y="231" width="368" height="216" rx="18"/>
+  <rect x="530" y="231" width="404" height="216" rx="18" fill="#075c4d"/>
+  <rect class="card" x="1032" y="231" width="384" height="216" rx="18"/>
+  <rect class="card" x="64" y="533" width="368" height="220" rx="18"/>
+  <rect class="card" x="530" y="533" width="404" height="220" rx="18"/>
+  <rect x="1032" y="533" width="384" height="220" rx="18" fill="#fff3d9" stroke="#dfc68e" stroke-width="2"/>
+
+  <g class="link" marker-start="url(#arrow)" marker-end="url(#arrow)">
+    <path d="M440 342h82"/><path d="M942 342h82"/><path d="M732 455v70"/>
+  </g>
+  <g class="link" marker-end="url(#arrow)"><path d="M248 455v70"/></g>
+  <g fill="none" stroke="#98671d" stroke-width="3" stroke-dasharray="8 6" stroke-linejoin="round" marker-start="url(#gold)" marker-end="url(#gold)">
+    <path d="M886 455v43h338v27"/>
+  </g>
+  <text class="fine" x="458" y="320">JSON</text>
+  <text class="fine" x="956" y="320">Rules</text>
+  <text class="fine" x="264" y="497">Inspect</text>
+  <text class="fine" x="750" y="497">Snapshots</text>
+  <text class="fine amber" x="1240" y="506">HTTPS</text>
+
+  <g color="#006951" class="icon" transform="translate(369 253)">
+    <rect width="35" height="27" rx="4"/><path d="M0 9h35M6 5h1M11 5h1"/>
+  </g>
+  <text class="label" x="90" y="273">INTERFACE</text>
+  <text class="h" x="90" y="319">Web browser</text>
+  <text class="body" x="90" y="356">English / Traditional Chinese</text>
+  <text class="body" x="90" y="386">Role-specific views</text>
+  <text class="body" x="90" y="416">Same-origin session</text>
+
+  <g color="#aff4d6" class="icon" transform="translate(875 252)">
+    <path d="M14 0 28 5v9q0 11-14 18Q0 25 0 14V5Z M7 15l5 5 10-11"/>
+  </g>
+  <text class="label mint" x="556" y="273">APPLICATION SERVER</text>
+  <text class="h white" x="556" y="319">FastAPI + Uvicorn</text>
+  <text class="body white" x="556" y="356">Check access and visibility</text>
+  <text class="body white" x="556" y="386">Validate model responses</text>
+  <text class="body white" x="556" y="416">Recheck sources before saving</text>
+
+  <g color="#006951" class="icon" transform="translate(1352 252)">
+    <path d="M0 4h36M0 15h36M0 26h36"/>
+    <g fill="#fff"><circle cx="10" cy="4" r="4"/><circle cx="28" cy="15" r="4"/><circle cx="16" cy="26" r="4"/></g>
+  </g>
+  <text class="label" x="1058" y="273">LOCAL ENGINE</text>
+  <text class="h" x="1058" y="319">Evidence and credit</text>
+  <text class="body" x="1058" y="356">ForgeExtract selects quotes</text>
+  <text class="body" x="1058" y="386">ForgeScore applies five weights</text>
+  <text class="body" x="1058" y="416">Optional Ollama suggestions</text>
+
+  <g color="#006951" class="icon" transform="translate(373 553)">
+    <path d="M0 0h20l9 9v24H0Z M20 0v9h9M7 16h15M7 23h11"/>
+  </g>
+  <text class="label" x="90" y="575">HUMAN REVIEW</text>
+  <text class="h" x="90" y="621">Cited proposal</text>
+  <text class="body" x="90" y="658">Trace a quote to its author</text>
+  <text class="body" x="90" y="688">Compare drafts and appeal</text>
+  <text class="body" x="90" y="718">Export HTML or JSON</text>
+
+  <g color="#006951" class="icon" transform="translate(871 554)">
+    <ellipse cx="16" cy="6" rx="16" ry="6"/><path d="M0 6v20a16 6 0 0 0 32 0V6M0 16a16 6 0 0 0 32 0"/>
+  </g>
+  <text class="label" x="556" y="575">PERSISTENT STORE</text>
+  <text class="h" x="556" y="621">SQLite</text>
+  <text class="body" x="556" y="658">Versions, comments and citations</text>
+  <text class="body" x="556" y="688">Scorecards, appeals and audit log</text>
+  <text class="body" x="556" y="718">Private offers and usage records</text>
+
+  <g color="#805617" class="icon" transform="translate(1351 555)">
+    <path d="M8 27a8 8 0 0 1 0-16A12 12 0 0 1 32 12a8 8 0 0 1-1 15Z"/>
+  </g>
+  <text class="label amber" x="1058" y="575">EXTERNAL PROVIDER</text>
+  <text class="h" x="1058" y="621">DeepSeek Flash</text>
+  <text class="body" x="1058" y="658">Public project + explicit consent</text>
+  <text class="body" x="1058" y="688">Selected excerpts and aliases</text>
+  <text class="body" x="1058" y="718">Draft text and advisory factors</text>
+
+  <path d="M64 821h1352" stroke="#c7dcd2" stroke-width="2"/>
+  <circle cx="77" cy="864" r="11" fill="#006951"/>
+  <path d="M72 864l4 4 7-8" fill="none" stroke="#fff" stroke-width="2.4"/>
+  <text x="104" y="871" font-size="22" font-weight="600">The original score survives review. Funding is simulated. No money or rights change hands.</text>
+</svg>
